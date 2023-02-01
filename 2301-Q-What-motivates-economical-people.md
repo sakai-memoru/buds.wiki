@@ -1,6 +1,15 @@
+#motivation #principle #want #chiebukuro 
+
+## Subject : Homo economicus
+
+- wiki
+	- https://en.wikipedia.org/wiki/Homo_economicus
+
 ## Question
 
-- おカネ稼ぎをしたい人のモチベーションの源って、性欲ですよね？
+- おカネ稼ぎをしたい人の<mark style="background: #FFF3A3A6;">モチベーション</mark> ==motivation== の源って、性欲ですよね？
+	- ==want==
+	- ==principle==
 
 ## Ans
 
@@ -21,5 +30,21 @@
 その上にある社会や集団からの承認、もしくは、尊重を受けることの欲求が強い方が、地位を求めたり、おカネを稼ぐことに固執したりするのかと、考えます。 
 
 現代は、多様化していますので、自分のやりたいことで、楽しく生きるという「自己実現」を目指す方も、多くなりつつありますね
+
+### reference
+
+- [Maslow's hierarchy of needs - Wikipedia](https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs)
+	- https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs
+
+### diagrams
+![maslow's hierarchy of needs](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/MaslowHierarchy.png/319px-MaslowHierarchy.png)
+- Physiological
+- Safty
+- Belonging and love
+- Esteem
+- Cognitive
+- Aesthetic
+- self-actualization
+- transcedence
 
 [EOF]

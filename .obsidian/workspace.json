@@ -25,14 +25,38 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2301-Q-What-motivates-economical-people.md",
+                "file": "2301-Q-Is-it-true-we-do-not-need-to-repay-JGB-which-Jpn-Gov-Issued.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "0af221b7a6e95c10",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2301-Q-How-Money-in-the-market-increase.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "2ba4bf829eea0d5a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2301-Q-How-Money-in-the-market-increase.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -98,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2301-Q-What-motivates-economical-people.md",
+                "file": "2301-Q-How-Money-in-the-market-increase.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "2301-Q-What-motivates-economical-people.md",
+                "file": "2301-Q-How-Money-in-the-market-increase.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2301-Q-What-motivates-economical-people.md"
+                "file": "2301-Q-How-Money-in-the-market-increase.md"
               }
             }
           }
@@ -159,10 +183,13 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "d19b767b8c26ceb3",
+  "active": "2ba4bf829eea0d5a",
   "lastOpenFiles": [
     "Economics.md",
+    "2301-Q-How-Money-in-the-market-increase.md",
     "2301-Q-What-motivates-economical-people.md",
+    "2301-Q-Is-it-true-we-do-not-need-to-repay-JGB-which-Jpn-Gov-Issued.md",
+    "Untitled.md",
     "Home-of-buds.md",
     "Home.md"
   ]
