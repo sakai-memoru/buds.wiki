@@ -37,7 +37,9 @@
 	- https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs
 
 ### diagrams
+
 ![maslow's hierarchy of needs](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/MaslowHierarchy.png/319px-MaslowHierarchy.png)
+
 - Physiological
 - Safty
 - Belonging and love
