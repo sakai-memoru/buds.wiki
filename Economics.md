@@ -1,3 +1,6 @@
-- [[2301-Q-What-motivates-economical-people]]
-- [[2301-Q-Is-it-true-we-do-not-need-to-repay-JGB-which-Jpn-Gov-Issued]]
-- [[2301-Q-How-Money-in-the-market-increase]]
+
+### Japan Economy
+- 2611A-国債発行はむしろ国民の黒字
+  + https://note.com/memoru/n/n408e77b88d75
+- 2611A- 円建ての日本国債は、通貨発行
+  + https://note.com/memoru/n/n13f0220c9a1d
