@@ -4,5 +4,8 @@ Welcome to the buds wiki!
 
 ## [Economics](Economics)
 
-## [[Object-Centre Cognition]]
+## [[Object-Centered Cognition]]
 
+## [[Architectural ML]]
+
+## [[Cognitive Scientific Grammatical View of Language]]
