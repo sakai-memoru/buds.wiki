@@ -2,7 +2,7 @@ Welcome to the buds wiki!
 
 # # Concerns
 
-## [Economics](Economics)
+## [[OCC00‐Object Centre Cognition]]
 
 ## [[Object-Centered Cognition]]
 
