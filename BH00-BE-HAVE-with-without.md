@@ -1,6 +1,8 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h2>1. Abstract noun + -ful (the main pattern)</h2>
+<!--StartFragment--><html><head></head><body>
+<h1>Noun + -ful = be-With</h2>
+<h2>1. Abstract noun + -ful (the main pattern)</h2>
 <p>These mean "full of" or "having the quality of" the noun.</p>
 
 Noun | Adjective | Example
