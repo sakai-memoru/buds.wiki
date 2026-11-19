@@ -9,5 +9,7 @@
       + E: Experience, Experiment, Embodiment (Metaphor and Model explained), Example, Error, Exception
       + F: Focused Parameter and Property, Factorize (因数分解＝＞構造理解）, Factor Analysis
 
+---
+
 
 [EOF]
