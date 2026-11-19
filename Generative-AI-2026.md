@@ -8,4 +8,4 @@
 
 ## ## GAI2602-LLM and Context
 
-- [https://sakai-memoru.github.io/buds/htmls/2611//2611B-llm-context-model.html]
+- [2611B-llm-context-model.html](https://sakai-memoru.github.io/buds/htmls/2611/2611B-llm-context-model.html)
