@@ -9,3 +9,5 @@ Welcome to the buds wiki!
 ## [[Architectural ML]]
 
 ## [[Cognitive Scientific Grammatical View of Language]]
+
+## [[Generative AI 2026]]
