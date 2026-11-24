@@ -392,4 +392,4 @@ Subject = Center / Anchor
 
 この整理では、元の「中心→周辺」という発想を残しつつ、Figure–Ground、Attention、Reference/Anchor、Subject、Given/New Informationを同一視せず、相互に関係する別レイヤーとして分離しました。ここを分けると、今後 verb、object、preposition、tense、aspect まで一つの認知モデルで説明しやすくなります。
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/8bb64aa9-92c7-4a06-852c-fdbd8aba61e2" />
+<img max-width="100%" max-height="auto" alt="image" src="https://github.com/user-attachments/assets/8bb64aa9-92c7-4a06-852c-fdbd8aba61e2" />
